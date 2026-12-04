@@ -371,7 +371,7 @@ const education = [
     degree: "Licenciatura en trámite Sunedu",
     period: "2021 - 2025",
     time: "5 años",
-    image: "/certs/usil-bachiller-comunicacion-publicidad.webp",
+    image: "/certs/usil-licenciatura-comunicacion-y-publicidad.webp",
     Icon: GraduationCap,
     achievements: [
         "Estrategia en comunicación, marketing y branding.",
